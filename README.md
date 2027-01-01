@@ -84,8 +84,6 @@ I enjoy working with Large Language Models, AI agents, Retrieval-Augmented Gener
 ---
 
 ### 🤝 Let's Connect
-
-- 💼 LinkedIn: YOUR_LINKEDIN_URL
 - 💻 GitHub: https://github.com/pujariharshavardhan
 
 ---
